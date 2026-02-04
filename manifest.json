@@ -1,0 +1,21 @@
+{
+    "manifest_version": 3,
+    "name": "Jira Branch Namer",
+    "version": "1.0.1",
+    "description": "Facilita a criação do nome da branch.",
+    "permissions": ["activeTab", "scripting"],
+    "background": {
+      "service_worker": "background.js"
+    },
+    "content_scripts": [
+      {
+        "matches": ["https://*/*"],
+        "js": ["content.js"]
+      }
+    ],
+    "icons": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  }
